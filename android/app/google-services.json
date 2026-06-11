@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69608081124",
+    "project_id": "marketyeni-d7ee2",
+    "storage_bucket": "marketyeni-d7ee2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69608081124:android:0ff47e4eea5a17b19fcef1",
+        "android_client_info": {
+          "package_name": "com.example.market_yeni_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQE6HTxfIFnxImoG6Knu-2KSMbPZqi25c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
